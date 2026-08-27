@@ -12,10 +12,19 @@ Scratch 官方不再提供獨立離線版本，只提供 App Store 安裝，安�
 
 ## 使用方法
 
-### 使用 exe
+### 方法 1 (使用 exe)
 
-請下載 sb3link.exe 直接執行(不需系統管理權限)
+請下載 [sb3link.exe](https://github.com/AlexW867/sb3link/releases/latest/download/sb3link.exe) 直接執行(不需系統管理權限)
 
-### 使用 ps1
+### 方法 2 (使用 powershell)
 
-請下載 sb3link.ps1 使用 powershell 執行他(不需系統管理權限)
+請下載 [sb3link.ps1](https://raw.githubusercontent.com/AlexW867/sb3link/refs/heads/main/sb3link.ps1) 使用 powershell 執行此檔按(不需系統管理權限)
+
+### 執行完後
+
+執行完畢會自動開啟 設定 / 應用程式 / 預設應用程式
+
+兩種方法完成設定(任選一種)
+
+* 在預設應用程式視窗 找到 "輸入檔案類型或連結類型" 輸入 .sb3 然後點擊"選擇預設" 選擇 Scratch 3 即可
+* 在預設應用程式視窗 找到 下方 Scratch 3 點選 ">" 箭頭，點擊"選擇預設" 選擇 Scratch 3 即可

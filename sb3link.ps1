@@ -81,7 +81,6 @@ Write-Host ""
 Write-Host "已完成完整登錄設定。" -ForegroundColor Green
 Write-Host "即將自動開啟「設定 > 應用程式 > 預設應用程式」頁面..." -ForegroundColor Yellow
 Write-Host "請在裡面搜尋「Scratch」，點進去把 .sb3 設為預設。" -ForegroundColor Cyan
-Write-Host "或是關閉這些視窗 直接對 .sb3 檔案點兩下 選一率使用 Scratch 開啟即可" -ForegroundColor DarkGray
 
 Start-Sleep -Seconds 1
 
